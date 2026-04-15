@@ -1,6 +1,6 @@
 <h1 align="center">
 <a>
-    <img src="https://readme-typing-svg.herokuapp.com/?lines=Hello,+There!+👋;I'm+Miguel+Embudo;Nice+to+meet+you!&color=00FF00&center=true&size=30" alt="img">
+    <img src="https://readme-typing-svg.herokuapp.com/?lines=Hello,+There!+👋;I'm+Miguel+Cambumbo;Nice+to+meet+you!&color=00FF00&center=true&size=30" alt="img">
   </a>
 </h1>
 
@@ -10,7 +10,7 @@
 
 class SRE:
     def __init__(self):
-        self.name = "Christian Gonzalez"
+        self.name = "Miguel del Cura"
         self.spoken_languages = ["es_ES", "en_US"]
         self.roles = ["Site Reliability Engineer", "Systems Engineer"]
         self.main_skills = ["Infrastructure Scaling", "Automation", "Incident Management"]
